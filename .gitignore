@@ -1,0 +1,32 @@
+# --- CMSSW build / scram artifacts (never commit these) ---
+.SCRAM/
+.scram/
+.poison/
+
+# --- Compiled / generated files ---
+*.o
+*.so
+*.d
+*.pcm
+*.a
+*.pyc
+__pycache__/
+
+# --- ROOT / job outputs (data products, not source) ---
+*.root
+*.log
+*.out
+*.err
+
+# --- CRAB / grid job areas + generated file lists ---
+crab_projects/
+crab_*/
+skim_filelist.txt
+*.tar.gz
+
+# --- Editor / OS cruft ---
+.DS_Store
+*~
+*.swp
+.vscode/
+.idea/

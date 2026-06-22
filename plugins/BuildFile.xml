@@ -1,0 +1,10 @@
+<use name="FWCore/Framework"/>
+<use name="FWCore/Utilities"/>
+<use name="FWCore/ParameterSet"/>
+<use name="DataFormats/PatCandidates"/>
+<use name="DataFormats/VertexReco"/>
+<use name="DataFormats/Math"/>
+<use name="CommonTools/UtilAlgos"/>
+<use name="root"/>
+
+<flags EDM_PLUGIN="1"/>
